@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <title>Rajniti — The Political Brawl</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23006a4e'/%3E%3Ccircle cx='40' cy='50' r='30' fill='%23f42a41'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;700&family=Hind+Siliguri:wght@400;600;700&family=Press+Start+2P&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="loading-screen">
+        <div class="loading-title">রাজনীতি</div>
+        <div class="loading-sub">The Political Brawl</div>
+        <div class="loading-spinner"></div>
+        <div class="loading-hint">লোড হচ্ছে…</div>
+    </div>
+
+    <canvas id="three-canvas"></canvas>
+    <div id="game-container"></div>
+
+    <div id="rotate-prompt" class="hidden">
+        <div class="rotate-icon">⟳</div>
+        <div class="rotate-text">ফোনটা ঘুরিয়ে নিন (Landscape)</div>
+    </div>
+
+    <button id="fullscreen-btn" title="Fullscreen">⛶</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+        }
+    }
+    </script>
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
