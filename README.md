@@ -55,3 +55,9 @@ the developer holds no real-world political position through it.
 If you're a real political party who feels caricatured, the answer is
 that *every* loud populist on Earth looks like the populist character.
 That's how satire works.
+
+## Server notes
+
+`server.js` binds to `127.0.0.1` by default (set `HOST=0.0.0.0` to expose it on
+your LAN), serves only `index.html`, `style.css`, `src/` and `assets/`, rate-limits
+`/tts` and caps the on-disk TTS cache. Tests: `npm test`.
